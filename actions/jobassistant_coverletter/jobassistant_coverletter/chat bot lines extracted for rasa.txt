@@ -1,0 +1,30 @@
+#these were copied and pasted in no order - to be drawn on while creating RASA chat bot dialogue:
+
+
+skills : "JobAssistant is searching this position for any skills that it requires that aren't in your resume..."
+
+conclusion: "Goodluck for the job! JobAssistant is happy to help!"
+
+new_string = "OK JobAssistant has" + str(number_of_questions) + " questions for you!"
+
+ not_available = "Unfortunately JobAssistant doesn't know how to write for that position yet, " \
+                  "but it will start learning soon. In the meantime, see below for a list of currently available positions JobAssistant can " \
+                    "write for."
+
+dialogue = "I have prepared a base cover letter for you for this job. Have a read through below:"
+
+    text_with_new_line = "JobAssistant has prepared an even More tailored cover letter for this position. " \
+                         "See  below:" + "\n"
+
+                     "Unfortunately JobAssistant can't find information on this company. This could mean it has yet to gain a significant presence online. JobAssistant recommends doing further investigation into the credibilty of the company."
+
+["No relevant articles to fetch at this time"]
+
+
+    text_with_new_line = "JobAssistant has identified skills that are required for the position, but that " \
+                         "you don't seem to have on your resume. So to be helpful, JobAssistant has found the " \
+                         "following resources that you can use to skill up for the job!" + "\n"
+
+
+            text_with_new_line = "Congrats! JobAssistant couldn't find any skills in this position that you don't already " \
+                                 "possess! You are well and truly ready for this position!" + "\n"

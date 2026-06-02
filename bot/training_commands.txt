@@ -1,0 +1,1 @@
+rasa train --config jobassistant_core_and_nlu/config.yml --domain jobassistant_core_and_nlu/domain.yml --data jobassistant_core_and_nlu/data/

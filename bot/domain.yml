@@ -1,0 +1,226 @@
+slots:
+  org:
+    type: unfeaturized
+    auto_fill: false
+  job:
+    type: unfeaturized
+    auto_fill: false
+  person:
+    type: unfeaturized
+    auto_fill: false
+  user_fullname:
+    type: unfeaturized
+    auto_fill: false
+  raw_job_title:
+    type: unfeaturized
+  reconciled_job:
+    type: unfeaturized
+  industry:
+    type: unfeaturized
+  job_general_questions:
+    type: unfeaturized
+  job_specialist_questions:
+    type: unfeaturized
+#  job_specialist_questions_buttons:
+#    type: list
+  specialist_list_questions_with_ids:
+    type: unfeaturized
+    initial_value: []
+  specialist_button_questions_with_ids:
+    type: unfeaturized
+    initial_value: []
+  specialist_text_questions_with_ids:
+    type: unfeaturized
+    initial_value: []
+  list_type_questions:
+    type: unfeaturized
+    initial_value: []
+  text_type_questions:
+    type: unfeaturized
+    initial_value: []
+  button_type_questions:
+    type: unfeaturized
+    initial_value: []
+  job_answer_first_general:
+    type: unfeaturized
+  job_answer_second_general:
+    type: unfeaturized
+  job_answer_third_general:
+    type: unfeaturized
+  job_two_general_question_required:
+    type: bool
+  job_three_general_question_required:
+    type: bool
+  job_answer_first_specialist:
+    type: unfeaturized
+  job_answer_second_specialist:
+    type: unfeaturized
+  job_answer_third_specialist:
+    type: unfeaturized
+  job_answer_fourth_specialist:
+    type: unfeaturized
+  job_answer_fifth_specialist:
+    type: unfeaturized
+  job_two_specialist_question_required:
+    type: bool
+  job_three_specialist_question_required:
+    type: bool
+  job_four_specialist_question_required:
+    type: bool
+  job_five_specialist_question_required:
+    type: bool
+  job_ad:
+    type: unfeaturized
+  last_answered_question:
+    type: unfeaturized
+  specialist_questions_ids:
+    type: unfeaturized
+    initial_value: []
+  general_questions_lead_ins:
+    type: unfeaturized
+    initial_value: []
+  num_of_generated_specialist_questions:
+    type: unfeaturized
+    initial_value: []
+  basic_cover_letter:
+    type: unfeaturized
+  full_cover_letter:
+    type: unfeaturized
+  edited_cover_letter:
+    type: unfeaturized
+  cover_letter_url:
+    type: unfeaturized
+  resume_url:
+    type: unfeaturized
+  sender_id:
+    type: unfeaturized
+  user_auth:
+    type: bool
+
+intents:
+  - start
+  - inform
+  - inform_org
+  - inform_person
+  - inform_company
+  - inform_job
+  - inform_correct
+  - inform_incorrect
+  - inform_finish_signup
+  - inform_go_onto_questions
+  - request_cover_letter:
+      use_entities: false
+  - inform_continue
+  - inform_signup
+  - inform_discontinue
+  - inform_general
+  - inform_specialist
+
+entities:
+  - org
+  - job
+  - person
+
+templates:
+  utter_ask_org:
+    - text: What company are you applying for?
+    - text: What's the name of the company you're applying for?
+    - text: Can you please type the company name?
+  utter_ask_job:
+    - text: What is the position you're going for?
+    - text: What position are you going for?
+    - text: What's the title of the position?
+  utter_ask_person:
+    - text: What's the employer's name or the name of the contact the cover letter will be addressed to? Please type 'skip' if you don't know who it's address to.
+    - text: Who is the person this cover letter is addressed to? Please type 'skip' if you don't know who the letter is addressed to.
+  utter_ask_user_fullname:
+    - text: Please type your full name.
+    - text: Please provide your full name.
+    - text: What's your full name?
+  utter_ask_user_fullname_again:
+    - text: Please provide your full name. First name and Second name only.
+    - text: Sorry, can you please type that again? Please provide your first name and surname.
+#  utter_ask_job_description:
+#    - Hi! I'm JobAssistant, your friendly assistant from outer space. I'm here to help you find a job! To begin, can you please copy and paste the entire job ad of position you're going for?
+  utter_skip_instruction:
+    - text: Please type 'skip' if you don't want to answer any of the questions I'm about to ask you.
+  utter_wrong_jobtitle:
+    - text: Sorry but I don't understand what you put in for job position. Can you check the position or please try a variation of the job title?
+    - text: Can you please try typing the job title again please? Perhaps try a variation of that position.
+    - text: Please check the position. You might want to try another variation of the job title so you can help me understand better.
+  utter_currently_dont_support:
+    - text: Unfortunately, at the moment, I don't write for that position.
+    - text: Sorry but currently I don't support that position.
+  utter_wrong_orgname:
+    - text: I didn't get the company name. Please try again?
+  utter_wrong_contactname:
+    - text: I didn't recognize the contact's name. Please check that the name is spelt correctly.
+  utter_ask_contact_name_only:
+    - text: Please type only the contact's first and second names.
+    - text: Sorry, I didn't get that. Please provide the first and second names of the contact.
+  utter_ask_company_name_only:
+    - text: Please type only the company name.
+    - text: Sorry, I didn't get that. Please provide only the company name.
+  utter_continue:
+    - text: Okay, let's continue
+  utter_finish_first_chat:
+    - text: Okay, come back any time to generate a PDF of your resume! Have a great day :)
+
+actions:
+  - utter_ask_org
+#  - utter_ask_position
+#  - utter_ask_job_description
+  - utter_ask_person
+  - utter_wrong_jobtitle
+#  - utter_wrong_companyname
+  - utter_wrong_contactname
+  - utter_skip_instruction
+  - action_check_job_ad
+  - action_ask_position
+  - action_ask_job_ad
+  - action_ask_fullname
+  - action_store_fullname
+  - action_store_position_answer
+  - action_ask_contact_name
+  - action_store_contact_name
+  - action_ask_company_name
+  - action_store_company_name
+  - action_ask_company_again
+  - action_ask_contact_name_again
+  - action_verify_correct
+  - action_reset_action_set_general_questionsform_slots_and_ask_position_again
+#  - action_store_answer
+  - action_show_basic_cover_letter
+  - action_show_basic_cover_letter_after_inform_incorrect
+  - action_ask_signup
+  - action_set_general_questions
+  - action_set_specialist_questions
+  - action_ask_first_general_question_out_of_two
+  - action_ask_second_general_question_out_of_two
+  - action_ask_first_general_question_out_of_three
+  - action_ask_second_general_question_out_of_three
+  - action_ask_third_general_question_out_of_three
+  - action_ask_first_random_specialist_question_out_of_two
+  - action_ask_second_random_specialist_question_out_of_two
+  - action_ask_first_random_specialist_question_out_of_three
+  - action_ask_second_random_specialist_question_out_of_three
+  - action_ask_third_random_specialist_question_out_of_three
+  - action_ask_first_random_specialist_question_out_of_four
+  - action_ask_second_random_specialist_question_out_of_four
+  - action_ask_third_random_specialist_question_out_of_four
+  - action_ask_fourth_random_specialist_question_out_of_four
+  - action_ask_first_random_specialist_question_out_of_five
+  - action_ask_second_random_specialist_question_out_of_five
+  - action_ask_third_random_specialist_question_out_of_five
+  - action_ask_fourth_random_specialist_question_out_of_five
+  - action_ask_fifth_random_specialist_question_out_of_five
+  - action_reset_form_slots_and_ask_position_again
+  - action_generate_detailed_cover_letter
+  - utter_continue
+  - utter_finish_first_chat
+
+forms:
+  - cover_letter_form
+
+#policies:
+#  - name: "FormPolicy"

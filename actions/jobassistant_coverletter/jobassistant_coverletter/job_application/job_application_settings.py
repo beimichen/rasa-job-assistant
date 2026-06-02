@@ -1,0 +1,6 @@
+# GLOBAL SETTINGS
+
+# do not set as less than 2
+NUMBER_OF_PARAGRAPHS = 3
+
+NUMBER_OF_GENERAL_QUESTIONS = 2

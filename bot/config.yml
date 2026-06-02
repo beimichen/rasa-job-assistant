@@ -1,0 +1,34 @@
+# Configuration for Rasa NLU.
+# https://rasa.com/docs/rasa/nlu/components/
+language: en
+pipeline: supervised_embeddings
+
+# Configuration for Rasa Core.
+# https://rasa.com/docs/rasa/core/policies/
+
+policies:
+  - name: "KerasPolicy"
+    featurizer:
+    - name: MaxHistoryTrackerFeaturizer
+      max_history: 10
+      state_featurizer:
+        - name: BinarySingleStateFeaturizer
+  - name: "MemoizationPolicy"
+    max_history: 20
+#  - name: "FallbackPolicy"
+#    fallback_action_name: "action_default_fallback"
+  - name: "FormPolicy"
+  - name: "MappingPolicy"
+#  - name: "path.to.your.policy.class"
+
+
+#  - name: KerasPolicy
+#    epochs: 50
+#    max_history: 10
+#    augmentation: 50
+#  - name: FallbackPolicy
+#    fallback_action_name: 'action_default_fallback'
+#  - name: MemoizationPolicy
+#    max_history: 20
+#  - name: FormPolicy
+#  - name: MappingPolicy

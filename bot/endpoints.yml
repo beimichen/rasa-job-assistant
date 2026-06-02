@@ -1,0 +1,11 @@
+action_endpoint:
+  url: http://localhost:5055/webhook # http://YOUR_HOST:5055/webhook
+
+#nlu:
+#  url: http://YOUR_HOST:5000 # http://localhost:5000 #
+
+tracker_store:
+    type: redis
+    url: YOUR_REDIS_HOST # localhost
+    port: 6379
+    db: 0

@@ -1,0 +1,304 @@
+{
+  "software developer": {
+    "intro": [
+      {
+        "text": "I have extensive experience in both in programming and software design, and I feel that my professional and educational background will satisfy the requirements of this position."
+      },
+      {
+        "text": "With extensive experience in both front-end and backend development, I feel that I have the skills and experience as a programmer to be an invaluable asset to your team."
+      }
+    ],
+    "body": [
+      {
+        "id": 1,
+        "default_response": "Throughout my career as a developer, I have specialised in the most well-adopted and mainstream programming languages, such as python, javascript, php, java, and C++.",
+        "custom_text_response": "In my career as a developer, I have specialised in the following well-adopted and mainstream programming languages: {}.",
+        "custom_text_response_one_element": "In my career as a developer, I have specialised in {}, due to its large development community and versatility in application.",
+        "question": "Please list the programming languages that you specialize in? (example: Python, Javascript, Java)",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 2,
+        "default_response": "I am an advocate for using and contributing to well-adopted and open-source frameworks.",
+        "custom_text_response": "I am an advocate for using and contributing to well-adopted and open-source frameworks, such as {}.",
+        "custom_text_response_one_element": "I am an advocate for using and contributing to well-adopted and open-source frameworks, such as {}.",
+        "question": "Please list the development frameworks that you specialize in? (example: Django, Ruby on rails, Spring)",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 3,
+        "default_response": "I have experience using modern development tools including git, continuous integration pipelines, and other productivity tools to maximize efficiency.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "Please describe your experience using mainstream productivity tools for development (such as git, docker, CICD pipelines, grunt.js ...) ",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 4,
+        "default_response": "I have had the privilege of working for an eclectic array of IT businesses, including startups, corporations, and SASS enterprise companies.",
+        "custom_text_response": "My previous employment spans an array of different environments, including {}. Thus, I am highly versatile, and able to adapt to different working environments.",
+        "custom_text_response_one_element": "My previous employment has largely been in the world of {}.",
+        "question": "Please list the categories of businesses you have previously worked for as a software developer. (for example: Start ups, small business, corporate, SASS Enterprise)",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 5,
+        "default_response": "Throughout my career as a developer, I have had experience in many aspects of development including feature development, monitoring production environments, and writing tests.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 6,
+        "default_response": "I am highly proficient with working in Unix and Linux environments, writing automation scripts and performing tasks that increase performance and team efficiency. I thoroughly enjoy working with a fast-paced and highly skilled team who value constant improvement and up-skilling.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      }
+    ],
+    "outro": [
+      {
+        "text": "I would be thrilled to have the opportunity to contribute to the development of your products, and I have no doubt I would excel and deliver above expectation."
+      }
+    ],
+    "parent_industry": "information and communication technology",
+    "sub_industry": "Software Engineering"
+  },
+  "call center agent": {
+    "intro": [
+      {
+        "text": "As a skilled communicator and problem-solver with significant experience ensuring outstanding customer service within high-volume call centers, I possess a wide range of knowledge and expertise that will allow me to contribute toward the success of your company."
+      },
+      {
+        "text": "As a personable, resilient, sales-oriented and skilled communicator, I believe I am the ideal applicant for call center agent role. "
+      }
+    ],
+    "body": [
+      {
+        "id": 1,
+        "default_response": "My background includes successfully enhancing customer response strategies, implementing new processes, and managing overall customer service functionality to maximize loyalty, productivity, and growth.",
+        "custom_text_response": "Throughout my prior experience in customer service, I have demonstrated numerous invaluable qualities that have attributed to my success, including {}.",
+        "custom_text_response_one_element": "Throughout my prior experience in customer service, {} have been a great contributor to my success.",
+        "question": "Please list the areas of customer service in which you have performed outstandingly? (example: my excellent and fast problem-solving skills, my abilities to develop a meaningful and personal rapport with customers)",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 2,
+        "default_response": "I have become adept in overseeing a wide variety of customer-facing responsibilities that maximize customer satisfaction, including CMS systems, and a variety ticketing support systems.",
+        "custom_text_response": "I have had experience using and optimizing a number of mainstream customer support solutions to maximize customer satisfaction, including {}.",
+        "custom_text_response_one_element": "I have had experience using and optimizing a number of mainstream customer support solutions to maximize customer satisfaction. The tool I have had the most experience using is {}.",
+        "question": "Please list the customer support solutions have you had experience using? (example: Genesys, Twilio Flex, Hatchbuck, Aircall, Zendesk)",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 3,
+        "default_response": "In addition to my experience using customer service software, I can also contribute to the optimization and implementation of such services to help all team members be successful",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 4,
+        "default_response": "I believe at the core of great customer service is establishing great relationships with customers. At the same time, I also possess the resilience and determination to convert customers and drive growth.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      }
+    ],
+    "outro": [
+      {
+        "text": "I would be thrilled to have the opportunity to become part of your customer service team, and I have no doubt I would excel and deliver above expectation."
+      }
+    ],
+    "parent_industry": "call centre and customer service",
+    "sub_industry": "Customer Service"
+  },
+  "waiter": {
+    "intro": [
+      {
+        "text": "As an enthusiastic professional with extensive experience in hospitality and customer service, I am prepared to make an immediate and positive impact on your restaurant."
+      },
+      {
+        "text": "Having performed outstandingly in a number of hospitality and customer service roles, I feel that I have the skills and experience to be an invaluable asset to your team."
+      }
+    ],
+    "body": [
+      {
+        "id": 1,
+        "default_response": "From taking customer orders and refilling glasses to setting tables and ensuring timely food and drink delivery, I am experienced and efficient in all aspects of this role.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 2,
+        "default_response": "I have provided excellent customer service in consecutive serving positions for both casual and fine dining establishments, and my previous employers routinely praised me for abilities to deliver excellent customer service.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 3,
+        "default_response": "I have expertise in preparing cocktails, coffee, and wine service.",
+        "custom_text_response": "I have expertise in {}.",
+        "custom_text_response_one_element": "I have expertise in the following areas: {}.",
+        "question": "Please list the areas in food preparation and customer service that you have had experience in. (example: cocktail preparation and serving, coffee making, wine service)",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 4,
+        "default_response": "In my last hospitality role, I was able to deliver in all areas. I had a wonderful relationship with local customers and other staff members, and I was able to autonomously solve problems as they arose.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "Please describe your experience working in a similar prior hospitality role. How were you able to deliver for customers and provide value to the business?",
+        "fillers": [],
+        "type": "text"
+      }
+    ],
+    "outro": [
+      {
+        "text": "I would be thrilled to have the opportunity to join your team and I have no doubt I would excel and deliver above expectation."
+      }
+    ],
+    "parent_industry": "hospitality and tourism",
+    "sub_industry": "Waiting Staff Services"
+  },
+  "chef": {
+    "intro": [
+      {
+        "text": "Food is my life passion! As a highly experienced and talented cook, it is my absolute privilege to apply as a chef at your restaurant."
+      },
+      {
+        "text": "Marvelous cuisine is my life passion! As a highly experienced and talented cook, it is my absolute privilege to apply as a chef at your restaurant."
+      }
+    ],
+    "body": [
+      {
+        "id": 1,
+        "default_response": "With extensive experience working in high pressure kitchens, I possess a wide range of knowledge and experience that will allow me to contribute toward the success of your establishment",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 2,
+        "default_response": "My expertise lies in successfully conceptualizing, developing, and implementing innovative menus to optimize guest satisfaction and retention while leading staff training initiatives and ensuring inventory and cost containment",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 3,
+        "default_response": "Additionally, my established ability to prepare successful menus for special events positions me to make a significant contribution to your restaurant.",
+        "custom_text_response": "I have expertise in creating unique and wonderful menus such as {}.",
+        "custom_text_response_one_element": "I specialize in creating menus for {}.",
+        "question": "List types of menus have you had experience creating?",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 4,
+        "default_response": "As a consummate chef, I am inspired cuisines from all continents and cultures. I am constantly on the look out for the latest cuisine trends, and I incorporate the best of them into my repertoire with flair and contemporary style.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "Please describe the inspiration behind your cooking?",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 5,
+        "default_response": "In my last restaurant, I was able to deliver in all areas. I had a wonderful relationship with local customers and other staff members, and I was able to autonomously solve problems as they arose.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "Please describe your experience working as a chef in a similar prior role. How were you able to deliver for customers and provide value to the business?",
+        "fillers": [],
+        "type": "text"
+      }
+    ],
+    "outro": [
+      {
+        "text": "I would be thrilled to have the opportunity to work at your restaurant and I have no doubt I would excel and deliver above expectation."
+      }
+    ],
+    "parent_industry": "hospitality and tourism",
+    "sub_industry": "Waiting Staff Services"
+  },
+  "NEW_TEMPLATE": {
+    "intro": [
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      }
+    ],
+    "body": [
+      {
+        "id": 1,
+        "default_response": "",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 2,
+        "default_response": "",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "",
+        "fillers": [],
+        "type": "text"
+      },
+      {
+        "id": 3,
+        "default_response": "",
+        "custom_text_response": "I have expertise in {}.",
+        "custom_text_response_one_element": "I have expertise in the following areas: {}.",
+        "question": "Which of the following skills",
+        "fillers": [],
+        "type": "list"
+      },
+      {
+        "id": 4,
+        "default_response": "In my last hospitality role, I was able to deliver in all areas. I had a wonderful relationship with local customers and other staff members, and I was able to autonomously solve problems as they arose.",
+        "custom_text_response": "",
+        "custom_text_response_one_element": "",
+        "question": "Please describe your experience working in a similar prior hospitality role. How were you able to deliver for customers and provide value to the business?",
+        "fillers": [],
+        "type": "text"
+      }
+    ],
+    "outro": [
+      {
+        "text": "I would be thrilled to have the opportunity to join your team and I have no doubt I would excel and deliver above expectation."
+      }
+    ],
+    "parent_industry": "hospitality and tourism",
+    "sub_industry": "Waiting Staff Services"
+  }
+}

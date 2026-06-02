@@ -1,0 +1,478 @@
+{
+  "active_form": {
+    "name": "cover_letter_form",
+    "rejected": true,
+    "validate": true
+  },
+  "events": [
+    {
+      "confidence": null,
+      "event": "action",
+      "name": "action_listen",
+      "policy": null,
+      "timestamp": 1551146242.12206
+    },
+    {
+      "event": "user",
+      "input_channel": "rest",
+      "parse_data": {
+        "entities": [],
+        "intent": {
+          "confidence": 1.0,
+          "name": "start"
+        },
+        "intent_ranking": [
+          {
+            "confidence": 1.0,
+            "name": "start"
+          }
+        ],
+        "text": "/start"
+      },
+      "text": "/start",
+      "timestamp": 1551146242.122447
+    },
+    {
+      "confidence": 0.994732615817256,
+      "event": "action",
+      "name": "cover_letter_form",
+      "policy": "policy_0_KerasPolicy",
+      "timestamp": 1551146242.3257542
+    },
+    {
+      "event": "form",
+      "name": "cover_letter_form",
+      "timestamp": 1551146242.32576
+    },
+    {
+      "event": "slot",
+      "name": "requested_slot",
+      "timestamp": 1551146242.325762,
+      "value": "job"
+    },
+    {
+      "data": {
+        "attachment": null,
+        "buttons": null,
+        "elements": null
+      },
+      "event": "bot",
+      "text": "What is the position you're going for?",
+      "timestamp": 1551146242.325769
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "action_listen",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146242.367502
+    },
+    {
+      "event": "user",
+      "input_channel": "rest",
+      "parse_data": {
+        "entities": [
+          {
+            "confidence": 0.9463315532282405,
+            "end": 18,
+            "entity": "job",
+            "extractor": "ner_crf",
+            "start": 0,
+            "value": "software developer"
+          }
+        ],
+        "intent": {
+          "confidence": 0.25795137134712137,
+          "name": "inform"
+        },
+        "intent_ranking": [
+          {
+            "confidence": 0.25795137134712137,
+            "name": "inform"
+          },
+          {
+            "confidence": 0.15149490814251687,
+            "name": "inform_job"
+          },
+          {
+            "confidence": 0.10590633400458453,
+            "name": "inform_org"
+          },
+          {
+            "confidence": 0.08498459946832768,
+            "name": "inform_person"
+          },
+          {
+            "confidence": 0.06294236926596172,
+            "name": "affirm_incorrect"
+          },
+          {
+            "confidence": 0.05958488156708935,
+            "name": "inform_logged_in_but_discontinue"
+          },
+          {
+            "confidence": 0.057990471171595746,
+            "name": "affirm_correct"
+          },
+          {
+            "confidence": 0.05630665353668982,
+            "name": "inform_continue"
+          },
+          {
+            "confidence": 0.055538192089445076,
+            "name": "request_cover_letter"
+          },
+          {
+            "confidence": 0.05427416499249567,
+            "name": "inform_signup"
+          }
+        ],
+        "model": "model_20190225-134050",
+        "project": "default",
+        "text": "Software Developer _ Bud Corporation Pty Ltd _ More jobs from this company _ The Company _  _ The Company is a fast-growing Financial Services business and is the largest in its niche in Australia. Our goal is to become a major global player within the next three years. We have a range of Software Developer positions open at the moment. This is an extra-ordinary opportunity to build a rewarding career by joining our development team and to be part of the next wave of our global success. The company is headquartered in Sydney and you will be working in a sleek, modern office of ours conveniently located in the CBD. _  _   _  _ About you _  _ You are a result-driven, self-motivated, hard-working software developer, who are passionate about the work you do, and about the software that you create and maintain. The team and the company can rely on you to bring the results and you are willing to take the ownership of the tasks that are assigned. You should have excellent communication and other interpersonal skills. You are a team player, but you are also comfortable working on your own when needed.  _  _   _  _ Responsibilities _  _ 1.    Assist in the design of software to meet both functional and technical requirements _ 2.    Develop and implement new software applications _ 3.    Maintain and improve the functionality and performance of existing software _ 4.    Document the code and changes thoroughly _ 5.    Participate in the execution and documentation of software testing _ 6.    Design and update software database _ 7.    Document the software requirements, functional specs and writing the technical documents _ 8.    Communicate clearly and regularly with the team members and if required with the other departments and the management _ 9.    Accomplish the mission by the completion of the required results _  _   _  _ Technical Experience and Skills _  _ 1.    Minimum 3 - 5 years hands-on coding experience with C# and .NET Technologies _ 2.    Minimum 2 - 3 years experience with database technologies, SQL, Stored Procedures, Entity Framework, LINQ or ADO.NET _ 3.    Extensive experience in Object Oriented Programming _ 4.    Must have commercial experience in Web Development (ASP.net, MVC, JavaScript) and Web Services (Web API) Development _ 5.    Must have commercial experience in Service Oriented and Event Driven Architectures (Micro Services, Message Bus, Micro ORM etc) _ 6.    Experience in software testing, unit testing is a PLUS _ 7.    Experience in software best principles and practices _  _ Qualifications _ 1.    BSc Degree in Computer Science, Software Engineering or related discipline from a recognized tertiary institution _ 2.    Software certifications are a PLUS (Microsoft, Oracle, AWS etc) _  _   _  _ Ready for the challenge?  _  _ Send us your CV, a short cover letter to drag our attention, and share a piece of code you are specifically proud of. _   _ For us your code defines your development skills, so please remember the OOP, SOLID, and the best practices such as documentation of the code and naming conventions. _  _ If you are short-listed, we will then contact you with the next step. _  _ Thank you."
+      },
+      "text": "Software Developer _ Bud Corporation Pty Ltd _ More jobs from this company _ The Company _  _ The Company is a fast-growing Financial Services business and is the largest in its niche in Australia. Our goal is to become a major global player within the next three years. We have a range of Software Developer positions open at the moment. This is an extra-ordinary opportunity to build a rewarding career by joining our development team and to be part of the next wave of our global success. The company is headquartered in Sydney and you will be working in a sleek, modern office of ours conveniently located in the CBD. _  _   _  _ About you _  _ You are a result-driven, self-motivated, hard-working software developer, who are passionate about the work you do, and about the software that you create and maintain. The team and the company can rely on you to bring the results and you are willing to take the ownership of the tasks that are assigned. You should have excellent communication and other interpersonal skills. You are a team player, but you are also comfortable working on your own when needed.  _  _   _  _ Responsibilities _  _ 1.    Assist in the design of software to meet both functional and technical requirements _ 2.    Develop and implement new software applications _ 3.    Maintain and improve the functionality and performance of existing software _ 4.    Document the code and changes thoroughly _ 5.    Participate in the execution and documentation of software testing _ 6.    Design and update software database _ 7.    Document the software requirements, functional specs and writing the technical documents _ 8.    Communicate clearly and regularly with the team members and if required with the other departments and the management _ 9.    Accomplish the mission by the completion of the required results _  _   _  _ Technical Experience and Skills _  _ 1.    Minimum 3 - 5 years hands-on coding experience with C# and .NET Technologies _ 2.    Minimum 2 - 3 years experience with database technologies, SQL, Stored Procedures, Entity Framework, LINQ or ADO.NET _ 3.    Extensive experience in Object Oriented Programming _ 4.    Must have commercial experience in Web Development (ASP.net, MVC, JavaScript) and Web Services (Web API) Development _ 5.    Must have commercial experience in Service Oriented and Event Driven Architectures (Micro Services, Message Bus, Micro ORM etc) _ 6.    Experience in software testing, unit testing is a PLUS _ 7.    Experience in software best principles and practices _  _ Qualifications _ 1.    BSc Degree in Computer Science, Software Engineering or related discipline from a recognized tertiary institution _ 2.    Software certifications are a PLUS (Microsoft, Oracle, AWS etc) _  _   _  _ Ready for the challenge?  _  _ Send us your CV, a short cover letter to drag our attention, and share a piece of code you are specifically proud of. _   _ For us your code defines your development skills, so please remember the OOP, SOLID, and the best practices such as documentation of the code and naming conventions. _  _ If you are short-listed, we will then contact you with the next step. _  _ Thank you.",
+      "timestamp": 1551146256.30921
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "cover_letter_form",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146256.4111412
+    },
+    {
+      "event": "slot",
+      "name": "job",
+      "timestamp": 1551146256.411145,
+      "value": "software developer"
+    },
+    {
+      "event": "slot",
+      "name": "requested_slot",
+      "timestamp": 1551146256.411148,
+      "value": "org"
+    },
+    {
+      "data": {
+        "attachment": null,
+        "buttons": null,
+        "elements": null
+      },
+      "event": "bot",
+      "text": "Okay, I didn't get the company name from the job ad. Can you please provide me the company name you're applying for?",
+      "timestamp": 1551146256.411152
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "action_listen",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146256.455194
+    },
+    {
+      "event": "user",
+      "input_channel": "rest",
+      "parse_data": {
+        "entities": [
+          {
+            "confidence": 0.790594179113909,
+            "end": 24,
+            "entity": "org",
+            "extractor": "ner_crf",
+            "start": 18,
+            "value": "google"
+          }
+        ],
+        "intent": {
+          "confidence": 0.2875083291474117,
+          "name": "inform_org"
+        },
+        "intent_ranking": [
+          {
+            "confidence": 0.2875083291474117,
+            "name": "inform_org"
+          },
+          {
+            "confidence": 0.15335948267856436,
+            "name": "inform_job"
+          },
+          {
+            "confidence": 0.07603050606092032,
+            "name": "affirm_incorrect"
+          },
+          {
+            "confidence": 0.07498672538000006,
+            "name": "inform_person"
+          },
+          {
+            "confidence": 0.06385981520713728,
+            "name": "inform"
+          },
+          {
+            "confidence": 0.05995379459629691,
+            "name": "request_cover_letter"
+          },
+          {
+            "confidence": 0.05989705621894629,
+            "name": "inform_logged_in_and_continue"
+          },
+          {
+            "confidence": 0.05974048746071233,
+            "name": "inform_continue"
+          },
+          {
+            "confidence": 0.05941838020393419,
+            "name": "inform_logged_in_but_discontinue"
+          },
+          {
+            "confidence": 0.05510983367655807,
+            "name": "affirm_correct"
+          }
+        ],
+        "model": "model_20190225-134050",
+        "project": "default",
+        "text": "i want to work at google"
+      },
+      "text": "i want to work at google",
+      "timestamp": 1551146265.335443
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "cover_letter_form",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146265.434825
+    },
+    {
+      "event": "slot",
+      "name": "org",
+      "timestamp": 1551146265.4348302,
+      "value": "google"
+    },
+    {
+      "event": "slot",
+      "name": "requested_slot",
+      "timestamp": 1551146265.4348319,
+      "value": "person"
+    },
+    {
+      "data": {
+        "attachment": null,
+        "buttons": null,
+        "elements": null
+      },
+      "event": "bot",
+      "text": "What's the employer's name or the name of the contact the cover letter will be addressed to?",
+      "timestamp": 1551146265.434838
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "action_listen",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146265.479885
+    },
+    {
+      "event": "user",
+      "input_channel": "rest",
+      "parse_data": {
+        "entities": [
+          {
+            "confidence": 0.4640209317544466,
+            "end": 26,
+            "entity": "person",
+            "extractor": "ner_crf",
+            "start": 22,
+            "value": "john"
+          }
+        ],
+        "intent": {
+          "confidence": 0.23897469119369702,
+          "name": "inform_person"
+        },
+        "intent_ranking": [
+          {
+            "confidence": 0.23897469119369702,
+            "name": "inform_person"
+          },
+          {
+            "confidence": 0.12179634174548701,
+            "name": "inform_job"
+          },
+          {
+            "confidence": 0.09948859789573422,
+            "name": "inform"
+          },
+          {
+            "confidence": 0.09272533610575573,
+            "name": "inform_org"
+          },
+          {
+            "confidence": 0.06648947378560448,
+            "name": "inform_logged_in_and_continue"
+          },
+          {
+            "confidence": 0.06647347358833276,
+            "name": "affirm_correct"
+          },
+          {
+            "confidence": 0.06566947542121995,
+            "name": "request_cover_letter"
+          },
+          {
+            "confidence": 0.06526139922503563,
+            "name": "inform_logged_in_but_discontinue"
+          },
+          {
+            "confidence": 0.06257363911786659,
+            "name": "inform_signup"
+          },
+          {
+            "confidence": 0.061474751773536236,
+            "name": "affirm_incorrect"
+          }
+        ],
+        "model": "model_20190225-134050",
+        "project": "default",
+        "text": "the contact's name is John"
+      },
+      "text": "the contact's name is John",
+      "timestamp": 1551146294.247205
+    },
+    {
+      "event": "slot",
+      "name": "person",
+      "timestamp": 1551146294.2472188,
+      "value": "john"
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "cover_letter_form",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146294.350026
+    },
+    {
+      "event": "slot",
+      "name": "person",
+      "timestamp": 1551146294.3500319,
+      "value": "john"
+    },
+    {
+      "event": "form",
+      "name": null,
+      "timestamp": 1551146294.350035
+    },
+    {
+      "event": "slot",
+      "name": "requested_slot",
+      "timestamp": 1551146294.350037,
+      "value": null
+    },
+    {
+      "data": {
+        "attachment": null,
+        "buttons": [
+          {
+            "payload": "correct",
+            "title": "correct"
+          },
+          {
+            "payload": "incorrect",
+            "title": "incorrect"
+          }
+        ],
+        "elements": null
+      },
+      "event": "bot",
+      "text": "You want to work for google as a software developer and the contact's name is john",
+      "timestamp": 1551146294.350042
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "action_default_fallback",
+      "policy": "policy_1_FallbackPolicy",
+      "timestamp": 1551146294.396283
+    },
+    {
+      "event": "rewind",
+      "timestamp": 1551146294.3962848
+    },
+    {
+      "confidence": 1.0,
+      "event": "action",
+      "name": "action_listen",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146294.438643
+    },
+    {
+      "event": "user",
+      "input_channel": "rest",
+      "parse_data": {
+        "entities": [],
+        "intent": {
+          "confidence": 1.0,
+          "name": "yes_that_is_correct"
+        },
+        "intent_ranking": [
+          {
+            "confidence": 1.0,
+            "name": "yes_that_is_correct"
+          }
+        ],
+        "text": "/yes_that_is_correct"
+      },
+      "text": "/yes_that_is_correct",
+      "timestamp": 1551146296.673832
+    },
+    {
+      "confidence": 1.0,
+      "event": "action_execution_rejected",
+      "name": "cover_letter_form",
+      "policy": "policy_3_FormPolicy",
+      "timestamp": 1551146296.7513568
+    },
+    {
+      "confidence": 0.9985176369884438,
+      "event": "action",
+      "name": "action_show_basic_cover_letter",
+      "policy": "policy_0_KerasPolicy",
+      "timestamp": 1551146296.832373
+    },
+    {
+      "confidence": 0.9999999599599341,
+      "event": "action",
+      "name": "action_listen",
+      "policy": "policy_0_KerasPolicy",
+      "timestamp": 1551146296.8787148
+    }
+  ],
+  "followup_action": null,
+  "latest_action_name": "action_listen",
+  "latest_event_time": 1551146296.8787148,
+  "latest_input_channel": "rest",
+  "latest_message": {
+    "entities": [],
+    "intent": {
+      "confidence": 1.0,
+      "name": "yes_that_is_correct"
+    },
+    "intent_ranking": [
+      {
+        "confidence": 1.0,
+        "name": "yes_that_is_correct"
+      }
+    ],
+    "text": "/yes_that_is_correct"
+  },
+  "paused": false,
+  "sender_id": "cb0e9533-e2e1-4151-b6c4-b65704a05a1d",
+  "slots": {
+    "job": "software developer",
+    "org": "google",
+    "person": null,
+    "requested_slot": "person"
+  }
+}
