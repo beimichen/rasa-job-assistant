@@ -6,7 +6,7 @@ job ad, reconciling the job title, asking position/industry-specific questions,
 and generating a tailored cover letter and resume.
 
 This is real-world, de-branded reference code from a production chatbot. It is
-published as a **learning resource and starting point** — the action server was
+published as a **learning resource and starting point** - the action server was
 tightly coupled to a backend API and S3, so external hosts and credentials have
 been replaced with placeholders. Expect to wire it up to your own backend.
 
@@ -45,14 +45,14 @@ rasa run --enable-api            # bot server
 rasa run actions                 # in another terminal: action server
 ```
 
-> Pin compatible `rasa`/`rasa-sdk` versions — this code targets the Rasa 1.x
+> Pin compatible `rasa`/`rasa-sdk` versions - this code targets the Rasa 1.x
 > API (`rasa-sdk==1.1.1`). Migrating to Rasa 3.x requires updating
 > `domain.yml`/`stories` to the newer formats.
 
 ## Configuration
 
 All external integration points (backend host, DB credentials, Redis, S3) are
-read from environment variables / placeholder constants — see `.env.example`,
+read from environment variables / placeholder constants - see `.env.example`,
 `bot/endpoints.yml`, and `bot/credentials.yml`. Never commit real secrets.
 
 ## Related
@@ -63,4 +63,4 @@ read from environment variables / placeholder constants — see `.env.example`,
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
